@@ -133,7 +133,7 @@ if (import.meta.vitest) {
         const preset = getChainPreset("devnet");
 
         expect(preset.assethubUrl).toBe("wss://asset-hub-paseo-rpc.n.dwellir.com");
-        expect(preset.bulletinUrl).toBe("wss://bulletin-paseo.tservices.es:8443");
+        expect(preset.bulletinUrl).toBe("wss://bullet.sik.rocks");
         expect(preset.registryAddress).toBe("0x05662b3dbd5dd9f2ff92d67630477e84b0b37c1f");
         expect(preset.productSdkEnvironment).toBe("devnet");
     });
